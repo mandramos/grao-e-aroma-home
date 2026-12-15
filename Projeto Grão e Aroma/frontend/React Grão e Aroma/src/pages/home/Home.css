@@ -1,0 +1,410 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+}
+
+.home_cabecalho {
+    background-color: #f4eada;
+    border: 2px solid #7a5230;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.cabecalho_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    gap: 100px;
+}
+
+.cabecalho_container .logo {
+    height: auto;
+    width: 100px;
+}
+
+.nav_cabecalho {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.nav_cabecalho a {
+    text-decoration: none;
+    color: #3e2a1f;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 16px;
+}
+
+.icone_menu {
+    display: none;
+}
+
+.home_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.banner_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px 40px;
+    gap: 20px;
+}
+
+.home_banner {
+    background-color: #E6D3B3;
+}
+
+.banner_container img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
+
+.box_texto span {
+    color: #3e2a1f;
+    font-size: 50px;
+    display: block;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.box_texto p {
+    font-size: 20px;
+    margin-bottom: 60px;
+}
+
+.box_texto a {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #e6d3b3;
+    text-decoration: none;
+    background-color: #32452c;
+    padding: 20px 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.home_subtitulo {
+    color: #3e2a1f;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    font-family: 'Playfair Display', Georgia, serif;
+    gap: 30px;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+.home_subtitulo h2 {
+    margin-top: 5%;
+}
+
+.container_cafes {
+    background-color: #f4eada;
+    margin: auto;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.vermelha_e_silvestre,
+.cacau_e_fineza,
+.sitrico_e_brilho,
+.caramelo_dourado {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: auto;
+    max-width: 650px;
+}
+
+.cafes {
+    align-items: center;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 12px;
+}
+
+.cafes img {
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 12px;
+}
+
+.img_mobile {
+    display: none;
+}
+
+.vermelha_e_silvestre img,
+.cacau_e_fineza img,
+.sitrico_e_brilho img,
+.caramelo_dourado img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+.vermelha_e_silvestre h3,
+.cacau_e_fineza h3,
+.sitrico_e_brilho h3,
+.caramelo_dourado h3 {
+    font-size: 30px;
+    align-items: center;
+    margin-bottom: 30px;
+    color: #3e2a1f;
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.vermelha_e_silvestre p,
+.cacau_e_fineza p,
+.sitrico_e_brilho p,
+.caramelo_dourado p {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    color: #7a5230;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.texto_cafe {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.img_2 {
+    width: 50px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.nossa_historia {
+    background-color: #f5eee5;
+    padding: 80px 8%;
+}
+
+.historia_container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.historia_conteudo,
+.historia_img {
+    flex: 1;
+    min-width: 0;
+}
+
+.historia_destaque {
+    color: #986b46;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.historia_conteudo h2 {
+    color: #402b20;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.historia_conteudo p {
+    color: #68574b;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.historia_foto img {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* =========================================
+   RESPONSIVO - TABLET (até 1024px)
+   ========================================= */
+@media (max-width: 1024px) {
+    .cabecalho_container {
+        gap: 30px;
+    }
+
+    .nav_cabecalho {
+        gap: 32px;
+    }
+
+    .banner_container {
+        padding: 40px 5%;
+    }
+
+    .banner_container img {
+        width: 360px;
+    }
+
+    .box_texto span {
+        font-size: 38px;
+    }
+
+    .cafes {
+        flex-wrap: wrap;
+        margin-bottom: 60px;
+    }
+
+    .historia_container {
+        gap: 35px;
+    }
+
+    .historia_conteudo h2 {
+        font-size: 34px;
+    }
+}
+
+/* =========================================
+   RESPONSIVO - TELEMÓVEL (até 768px)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Cabeçalho */
+    .cabecalho_container {
+        gap: 16px;
+    }
+
+    .nav_cabecalho {
+        display: none;
+    }
+
+    .icone_menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    /* Banner Principal */
+    .banner_container {
+        flex-direction: column;
+        text-align: center;
+        padding: 36px 20px;
+        gap: 28px;
+    }
+
+    .box_texto span {
+        font-size: 30px;
+        margin-bottom: 16px;
+    }
+
+    .box_texto p {
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+
+    .banner_container img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Subtítulo e Cards de Cafés */
+    .home_subtitulo {
+        text-align: center;
+        font-size: 18px;
+        padding: 24px 0;
+    }
+
+    .cafes {
+        flex-direction: column;
+        margin-bottom: 48px;
+        gap: 24px;
+    }
+
+    .vermelha_e_silvestre,
+    .cacau_e_fineza,
+    .sitrico_e_brilho,
+    .caramelo_dourado {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+        gap: 18px;
+    }
+
+    .vermelha_e_silvestre img,
+    .cacau_e_fineza img,
+    .sitrico_e_brilho img,
+    .caramelo_dourado img {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .vermelha_e_silvestre h3,
+    .cacau_e_fineza h3,
+    .sitrico_e_brilho h3,
+    .caramelo_dourado h3 {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    .vermelha_e_silvestre p,
+    .cacau_e_fineza p,
+    .sitrico_e_brilho p,
+    .caramelo_dourado p {
+        font-size: 16px;
+    }
+
+    /* Secção Nossa História (corrige a coluna espremida do print) */
+    .nossa_historia {
+        padding: 48px 20px;
+    }
+
+    .historia_container {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .historia_conteudo,
+    .historia_img {
+        width: 100%;
+    }
+
+    .historia_conteudo h2 {
+        font-size: 28px;
+        margin: 12px 0;
+    }
+
+    .historia_conteudo p {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .historia_foto img {
+        width: 100%;
+        max-height: 340px;
+    }
+
+    img, svg {
+    max-width: 100%;
+    display: block;
+    width: 200px;
+    align-items: center;
+}
+}

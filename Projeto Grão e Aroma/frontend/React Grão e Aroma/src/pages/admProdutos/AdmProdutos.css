@@ -1,0 +1,322 @@
+/* Importação das fontes do padrão Grão e Aroma */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Marck+Script&family=Montserrat:wght@400;500;600;700&display=swap');
+
+h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+}
+
+header {
+    background-color: var(--corPrincipal);
+    font-family: var(--fonthanken);
+}
+
+header img {
+    width: 150px;
+}
+
+.box_busca {
+    position: relative;
+}
+
+.menu-icon {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box_busca svg {
+    width: 20px;
+    position: absolute;
+    fill: #000000;
+}
+
+.box_busca input {
+    padding-bottom: 5px;
+    padding-left: 25px;
+    background-color: transparent;
+    border: none;
+    border-bottom: solid 1px #000000;
+    font-size: 20px;
+}
+
+.box_busca input:focus {
+    outline: none;
+}
+
+.link_inicio {
+    color: #000000cc;
+    text-decoration: none;
+    font-size: 20px;
+    position: relative;
+    justify-content: space-between;
+}
+
+.link_inicio hr {
+    margin-top: 7px;
+    width: 100px;
+    background-color: var(--corDourada);
+    border: none;
+    height: 1px;
+}
+
+/* ------------ BOTÃO DO MENU --------- */
+.header_container button {
+    background-color: transparent;
+    border: none;
+    display: none;
+}
+
+.header_container button svg {
+    width: 50px;
+}
+
+/* --------- SEÇÃO CADASTRO DE PRODUTOS ------- */
+
+.cad_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0;
+}
+
+/* --------- TÍTULOS (PADRÃO GRÃO E AROMA) --------- */
+
+.box_h2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+/* Título Principal ("Cadastro de Produtos") */
+.box_h2 h2 {
+    font-family: "Lora", serif;
+    font-weight: 600;
+    font-size: clamp(32px, 8vw, 50px);
+    line-height: 1.1;
+    color: #3e2a1f;
+    background: none;
+    -webkit-text-fill-color: initial;
+    margin: 0 0 8px 0;
+}
+
+/* Subtítulo ("Catálogo de produtos") */
+.box_h2 span {
+    position: relative;
+    bottom: auto;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: clamp(12px, 3.4vw, 15px);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ab8b3d;
+    margin-bottom: 12px;
+}
+
+/* Linha decorativa */
+.box_h2 hr {
+    max-width: 260px;
+    width: 100%;
+    height: 3px;
+    background-color: #ab8b3d;
+    border: none;
+    margin: 0;
+}
+
+/* --------- FORMULÁRIO -------- */
+
+form {
+    width: 100%;
+}
+
+.inputs_form {
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    max-width: 1200px;
+}
+
+#nome {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #444;
+    outline: none;
+    background: transparent;
+    padding: 5px 0;
+    font-size: 12px;
+    color: #333;
+    box-sizing: border-box;
+}
+
+#nome::placeholder {
+    color: #666;
+    opacity: 1;
+}
+
+label[for="nome"] {
+    display: block;
+    font-size: 11px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.campo-nome {
+    margin-bottom: 20px;
+}
+
+.lf_coluna {
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.lf_linha {
+    display: flex;
+}
+
+.input_img svg {
+    width: 24px;
+}
+
+.form_coluna1,
+.form_coluna2 {
+    width: 414px;
+    max-width: 45%;
+}
+
+.input_img span,
+form label {
+    font-family: var(--fonthanken);
+    text-transform: uppercase;
+    color: #000000;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.inputs_form input[type=text],
+.inputs_form textarea {
+    background-color: transparent;
+    border: none;
+    border-bottom: solid 1px #000000;
+    resize: none;
+}
+
+.inputs_form input[type=text]:focus,
+.inputs_form textarea:focus {
+    outline: none;
+}
+
+.linha_form {
+    margin-bottom: 20px;
+}
+
+.inputs_form input[type=file] {
+    display: none;
+}
+
+.input_img label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    border: solid 1px #7a5230;
+}
+
+.input_img label:hover {
+    cursor: pointer;
+}
+
+form input[type=checkbox],
+form input[type=text] {
+    height: 25px;
+    color: #000000;
+}
+
+.input_cat {
+    width: 79%;
+}
+
+.input_cat input {
+    max-width: 314px;
+    margin-right: 20px;
+}
+
+.input_valor {
+    width: 91%;
+}
+
+.input_valor input {
+    margin-right: 20%;
+    width: 360px;
+    border: none;
+}
+
+.btn-cadastrar {
+    width: 200px;
+    height: 42px;
+    background-color: #32452c;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    transition: 0.3s;
+}
+
+.btn-cadastrar:hover {
+    background-color: #7a5230;
+}
+
+/* --------- LISTA DE PRODUTOS ------- */
+
+.list_produtos {
+    background-color: #e7d0a961;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+table {
+    width: 100%;
+    font-family: var(--fonthanken);
+    text-transform: uppercase;
+    border-collapse: collapse;
+    justify-content: space-between;
+}
+
+thead {
+    font-size: 12px;
+    font-weight: 600;
+    color: #444444;
+    text-align: left;
+}
+
+tbody {
+    color: #7a5230;
+    justify-content: space-between;
+    align-items: center;
+}
+
+table svg {
+    width: 35px;
+    color: #bd0000;
+}
+
+th,
+td {
+    border-bottom: solid 1px #444444;
+    padding: 5px 10px;
+}

@@ -1,0 +1,138 @@
+.login-page {
+  background-color: #F4EADA;
+  color: #3e2a1f;
+  width: 100%;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  min-height: calc(100vh - 90px);
+}
+
+/* Metade esquerda: imagem contida sem estourar */
+.login-imagem {
+  flex: 0 0 50%;
+  max-width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.login-imagem img {
+  width: 100%;
+  height: 750px;
+  max-height: calc(100vh - 90px);
+  object-fit: cover;
+}
+
+/* Metade direita: formulário centralizado */
+.login-formulario {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.login-conteudo {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-conteudo .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+}
+
+.login-conteudo .input-group label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #3e2a1f;
+}
+
+.login-conteudo .input-group input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  font-size: 15px;
+  border: 1px solid #7a5533;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #3e2a1f;
+}
+
+/* Campo de senha + botão do olho */
+.campo-senha {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.campo-senha input {
+  padding-right: 42px;
+}
+
+.btn-olho {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #7a5533;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.login-erro {
+  color: #b91c1c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Botão principal */
+.login-conteudo .button1 {
+  width: 100%;
+  height: 44px;
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #7a5230;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-conteudo .button1:hover:not(:disabled) {
+  background-color: #5c3d23;
+}
+
+.login-conteudo .button1:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Responsivo */
+@media screen and (max-width: 900px) {
+  .login-imagem {
+    display: none;
+  }
+
+  .login-formulario {
+    padding: 48px 20px;
+  }
+}
