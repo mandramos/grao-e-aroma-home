@@ -19,7 +19,7 @@ function Home() {
     <div className="home_container banner_container">
       <div className="box_texto">
         <span>
-          Cada xicara,
+          Cada xícara,
           <br />
           uma nova sensação
         </span>
