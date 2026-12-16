@@ -1,0 +1,170 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nome": "Juliana Mendes",
+      "email": "graoearoma@example.com",
+      "password": "$2a$10$aqx4./G7mHliJ61DvPIOp.bmvjm7Sf7yWOuQm2hWEAXyd1KLWZY6G"
+    },
+    {
+      "id": 2,
+      "nome": "Ana Costa",
+      "email": "cafes@example.com",
+      "password": "cafes123"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Achocolatados & Doces",
+      "identificador": "achocolatados-e-doces",
+      "imagem": "/images/categories/achocolatadoedoce.jpg"
+    },
+    {
+      "id": 2,
+      "nome": "Amendoados & Cremosos",
+      "identificador": "amendoados-e-cremosos",
+      "imagem": "/images/categories/amendoadoecremoso.jpg"
+    },
+    {
+      "id": 3,
+      "nome": "Frutados & Refrescantes",
+      "identificador": "frutados-e-refrescantes",
+      "imagem": "/images/categories/frutadoerefrescante.jpg"
+    },
+    {
+      "id": 4,
+      "nome": "Café",
+      "identificador": "cafe",
+      "imagem": null
+    },
+    {
+      "id": 5,
+      "nome": "Chocolate",
+      "identificador": "chocolate",
+      "imagem": null
+    },
+    {
+      "id": 6,
+      "nome": "Amendoa",
+      "identificador": "amendoa",
+      "imagem": null
+    },
+    {
+      "id": 7,
+      "nome": "Frutas",
+      "identificador": "frutas",
+      "imagem": null
+    },
+    {
+      "id": 8,
+      "nome": "Cremosos",
+      "identificador": "torra",
+      "imagem": null
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Chocolatudo",
+      "descricaoCurta": "Chocolate especial, torra média",
+      "descricaoLonga": "Intensidade e aconchego em uma experiência irresistível.A intensidade do café encontra a sofisticação do chocolate belga, com notas aromáticas de amêndoas e uma finalização aveludada. Uma experiência envolvente, perfeita para os apaixonados por café, chocolate e momentos de aconchego..",
+      "precoPorKg": 100,
+      "ativo": true,
+      "imagem": "images/products/graoearoma_1.png",
+      "categoriaIds": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Aveludado",
+      "descricaoCurta": "Avelã tostado com caramelo salgado, torra média.",
+      "descricaoLonga": "Uma experiência aveludada, aromática e sofisticada.Notas de avelã tostada e aromas inspirados em trufas de chocolate se unem em uma experiência aveludada e sofisticada. Uma combinação envolvente para quem busca intensidade, aconchego e prazer em cada xícara.",
+      "precoPorKg": 100,
+      "ativo": true,
+      "imagem": "images/products/graoearoma_2.png",
+      "categoriaIds": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Doçura",
+      "descricaoCurta": "Caramelo tostado com baunilha, torra média.",
+      "descricaoLonga": "O equilíbrio perfeito entre intensidade e delicadeza.Inspirado nas notas adocicadas do caramelo tostado e no contraste do caramelo salgado, este café proporciona uma experiência equilibrada e acolhedora. Ideal para quem aprecia aromas que remetem a sobremesas sofisticadas.",
+      "precoPorKg": 100,
+      "ativo": true,
+      "imagem": "images/products/graoearoma_3.png",
+      "categoriaIds": [
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Frescor",
+      "descricaoCurta": "Menta selecionada, torra média",
+      "descricaoLonga": "Uma experiência refrescante, intensa e surpreendente.Combinação surpreendente entre a intensidade do café, as notas de chocolate amargo e o frescor da menta. Ideal para quem deseja fugir do tradicional e experimentar um sabor marcante, refrescante e cheio de personalidade.",
+      "precoPorKg": 100,
+      "ativo": true,
+      "imagem": "images/products/graoearoma_4.png",
+      "categoriaIds": [
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Brisa Rosa",
+      "descricaoCurta": "Frutas diversas vermelhas, torra clara.",
+      "descricaoLonga": "Delicadeza e personalidade em cada gole.Notas frutadas e delicadamente adocicadas se encontram com a intensidade do café, proporcionando uma experiência aromática envolvente. Uma escolha perfeita para quem aprecia sabores leves, diferenciados e surpreendentes.",
+      "precoPorKg": 100,
+      "ativo": true,
+      "imagem": "images/products/graoearoma_5.png",
+      "categoriaIds": [
+        3
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Mar Azul",
+      "descricaoCurta": "Macadâmia especial torrada, torra média.",
+      "descricaoLonga": "Uma combinação de sofisticação, suavidade e equilíbrio.Com notas aromáticas que remetem à macadâmia torrada, este café oferece uma experiência suave, amanteigada e sofisticada. Ideal para apreciar momentos de tranquilidade e transformar pequenas pausas em ocasiões especiais.",
+      "precoPorKg": 100,
+      "ativo": true,
+      "imagem": "images/products/graoearoma_6.png",
+      "categoriaIds": [
+        2
+      ]
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": 1,
+      "produtoId": 2,
+      "userId": 1,
+      "nomeAutor": "Juliana Mendes",
+      "nota": 9.5,
+      "comentario": "O equilíbrio entre o café e o chocolate é perfeito. A textura é maravilhosa.",
+      "criadoEm": "2026-11-08T14:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "produtoId": 2,
+      "userId": 2,
+      "nomeAutor": "Ana Costa",
+      "nota": 10,
+      "comentario": "Camadas delicadas e sabor marcante. Gostei muito!",
+      "criadoEm": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "produtoId": 1,
+      "userId": 1,
+      "nomeAutor": "Juliana Mendes",
+      "nota": 9.5,
+      "comentario": "Chocolate intenso e uma apresentação linda.",
+      "criadoEm": "2026-11-06T12:00:00.000Z"
+    }
+  ]
+}
